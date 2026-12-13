@@ -1,4 +1,4 @@
-# Security — Light Inyector
+# Security — Light Inyector™
 
 *Español más abajo.*
 
@@ -28,7 +28,7 @@ For anything else, technical support is at **support.inyector@light-ai.net**.
 
 ---
 
-# Seguridad — Light Inyector
+# Seguridad — Light Inyector™
 
 ## Cómo avisarnos de un fallo de seguridad
 
