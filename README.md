@@ -10,6 +10,11 @@ de terceros que viajan dentro de cada uno.
 - **Avisos de seguridad:** https://light-ai.net/inyector/es/security/
 - **Licencia:** el acuerdo de licencia va dentro del instalador y está en https://light-ai.net/inyector/es/legal/eula/.
   Este repositorio no contiene el código de Inyector.
+- **Marcas de terceros:** este repositorio menciona productos y marcas de terceros —entre otros, Ollama, Ubuntu,
+  Windows, Intel y AMD— con la única finalidad de describir la compatibilidad y la interoperabilidad de Inyector con
+  ellos, o los componentes de terceros que lleva dentro. Todas esas marcas pertenecen a sus respectivos titulares. Su
+  mención no implica afiliación, patrocinio, respaldo ni relación comercial alguna entre Light AI Solutions y esas
+  empresas o proyectos.
 
 **EN** · This is where the installers of **Inyector**, by Light AI Solutions™, are published, along with the source code
 of the third-party components shipped inside each one.
@@ -21,3 +26,8 @@ of the third-party components shipped inside each one.
 - **Security advisories:** https://light-ai.net/inyector/en/security/
 - **License:** the license agreement ships inside the installer and is at https://light-ai.net/inyector/en/legal/eula/.
   This repository does not contain Inyector's source code.
+- **Third-party trademarks:** this repository mentions third-party products and trademarks — among others, Ollama,
+  Ubuntu, Windows, Intel and AMD — solely to describe the compatibility and interoperability of Inyector with them, or
+  the third-party components it includes. All such marks belong to their respective owners. Their mention does not
+  imply any affiliation, sponsorship, endorsement or commercial relationship between Light AI Solutions and those
+  companies or projects.
